@@ -8,7 +8,6 @@
 | Oktober - 2021 | 1.0 | Galih | Penambahan repository baru,gitignore,readme,penambahan 2 branch(local dan firebase) dan penambahan fitur untuk menyimpan local dan memaluli firebase |
 
 ## Table of Content
-
 1. Introduction<br>
 
 1.1. Purpose & Objective<br>
