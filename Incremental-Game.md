@@ -184,17 +184,17 @@ Kedua solusi bagus karena data bisa di simpan dengan cepat dengan local dan data
 
 ### 6.1.1 Description
 
-Modul ini digunakan untuk menyimpan nilai koin emas dalam game ini. Jika pemain terus mengklik koin, nilai modul dapat meningkat, dan jika nilai modul digunakan untuk membeli/mengupgrade item, nilai modul dapat berkurang.
+Modul ini digunakan untuk menyimpan nilai koin dalam game ini. Jika pemain terus mengklik koin, nilai modul dapat meningkat, dan jika nilai modul digunakan untuk mengupgrade item, nilai koin dapat berkurang.
 
 ### 6.1.2 How to Use
 
-Gunakan modul ini ketika kita ingin menambah atau mengurangi koin emas dalam permainan. Modul ini juga dapat digunakan untuk perbandingan harga komoditas. Contoh: jika nilai modul ini lebih kecil dari harga barang, maka kita tidak dapat membeli barang tersebut.
+Gunakan modul ini ketika kita ingin menambah atau mengurangi koin permainan. inti dari modul ini adalah untuk memanage progress dari koin yang pemain dapatkan.
 
 ## 6.2 GameManager.AddGold(Double value)
 
 ### 6.2.1 Description
 
-Modul ini digunakan untuk menambahkan nilai koin emas ke dalam game. Saat memanggil modul ini, nilai modul UserDataManager.Progress.Gold otomatis akan meningkat sesuai dengan nilai parameter, dan menyimpan pencapaian pemain dengan memanggil modul UserDataManager.Save(bool uploadToCloud = false).
+Modul ini digunakan untuk menambahkan nilai koin ke dalam game. Saat memanggil modul ini, nilai modul UserDataManager.Progress.Gold otomatis akan meningkat sesuai dengan nilai parameter, dan menyimpan pencapaian pemain dengan memanggil modul UserDataManager.Save(bool uploadToCloud = false).
 
 ### 6.2.2 How to Use
 
@@ -208,4 +208,4 @@ Modul ini digunakan untuk menyimpan pencapaian pemain ke penyimpanan lokal dan c
 
 ### 6.3.2 How to Use
 
-Bila ingin menyimpan suatu pencapaian pemain ke cloud atau local storage, maka kita tinggal memanggil modul tersebut. Apabila kita ingin menyimpannya ke cloud storage maka tinggal kasih nilai true pada parameter dalam modul.
+Bila ingin menyimpan suatu pencapaian pemain ke cloud atau local storage, maka kita tinggal memanggil modul tersebut. Apabila kita ingin menyimpannya ke cloud storage maka beri nilai true pada parameter dalam modul.
