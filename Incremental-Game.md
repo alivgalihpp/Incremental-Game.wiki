@@ -163,11 +163,11 @@ Kedua solusi bagus karena data bisa di simpan dengan cepat dengan local dan data
 
 ## 4.1 Class Diagram
 
-![classdiagramchar](https://github.com/alivgalihpp/Incremental-Game/blob/main/136179988-62d76af2-515b-4a60-8b4d-15fe33cc6cfd.png?raw=true)
+![classdiagramchar](https://github.com/alivgalihpp/Incremental-Gamesh/blob/main/136179988-62d76af2-515b-4a60-8b4d-15fe33cc6cfd.png?raw=true)
 
 ## 4.2 Activity Diagram
 
-![dqaw](https://github.com/alivgalihpp/Incremental-Game/blob/main/122.png?raw=true)
+![dqaw](https://github.com/alivgalihpp/Incremental-Gamesh/blob/main/122.png?raw=true)
 
 ## 5 Administrative Data
 
